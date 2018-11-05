@@ -3,7 +3,7 @@ Welcome to the space-bc wiki!
 # Why create a Multiplanetary Building Code?
 Private space exploration will soon grow beyond the ability of modern legal frameworks to maintain human safety. At the same time, the current lengthy space program design process will comparatively hobble governments pursuing similar endeavours. 
 
-In this presentation, I argue why, why now, and how we must begin developing building codes for off-world infrastructure. In doing so, we will:
+I argue that we must begin developing building codes for off-world infrastructure. In doing so, we will:
 1. balance the reach of industry with the need for safety,
 2. lower the real and perceived barriers to international participation in space-oriented development, and
 3. pave a clearer regulatory path for all parties interested in space exploration.
